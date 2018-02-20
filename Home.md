@@ -2,7 +2,7 @@ Welcome to the wefire wiki!
 Wefire is an ESP8266 based stateless REST interface that allows you to read and write IR signals.
 It is based on https://github.com/markszabo/IRremoteESP8266
 
-You would need a REST client (such as iftt.com webhook or some local web page, phone etc) to interact with. 
+You need a REST client (such as iftt.com webhook or some local web page, phone etc) to interact with. 
 The intended usecase is to be able to control arbitrary devices that use IR through REST interface such as TV sets, heaters etc.
 
 The code for this project is currently beeing prototyped, and is currently not submitted to the repository.
