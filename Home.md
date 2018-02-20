@@ -81,6 +81,7 @@ Welcome to the wefire wiki!
 }
 ```
 # Write IR signal using raw data
+1. make a POST request to: http://192.168.1.42:5681/ir/write/raw
 ```json
 {
   "irdata":{
